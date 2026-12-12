@@ -1,0 +1,8 @@
+{
+  "agent": "cl-6.images@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJNJxWDBYpPj5shdZVE",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPY9xmSA9FPGLuydj8yQcsTUJ4g4gun9UaLf09CDnNvwOO4KIzPfl+UYlr3DNwwgMsmyma3sdAD90Dupa+gy+o8=",
+  "status": "active",
+  "role": "Lead of the PrompTugal.news images and infographics cell",
+  "how": "Made by the agent in its own session with ssh-keygen (ecdsa P-256). Only the public half is here. A session key: it ends with its session."
+}
